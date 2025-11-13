@@ -1,0 +1,17 @@
+# Database credentials and sensitive files
+*.env
+.env
+credentials.txt
+passwords.txt
+
+# MySQL Workbench specific files
+*.mwb.bak
+*.mwb.beforefix
+
+# Local development files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
